@@ -1,0 +1,1 @@
+Note: next.config.js will be generated below.

@@ -1,0 +1,19 @@
+{
+  "name": "rutascreativas-app",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -ws build",
+    "dev": "npm run -ws dev",
+    "lint": "npm run -ws lint || true",
+    "format": "npm run -ws format || true",
+    "db:generate": "npm --workspace @rutascreativas/db run generate",
+    "db:migrate": "npm --workspace @rutascreativas/db run migrate",
+    "db:seed": "npm --workspace @rutascreativas/db run seed",
+    "postinstall": "npm run db:generate"
+  }
+}

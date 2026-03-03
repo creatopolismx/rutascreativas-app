@@ -1,0 +1,10 @@
+node_modules
+Dockerfile
+.docker
+.git
+.gitignore
+.next
+coverage
+dist
+build
+**/.DS_Store
